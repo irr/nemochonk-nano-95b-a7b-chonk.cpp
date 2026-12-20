@@ -1,0 +1,16 @@
+# Local model weights downloaded by run.sh
+/models/
+*.gguf
+
+# Local chonk.cpp runtime installed by run.sh
+/.chonk/
+
+# Local environment and logs
+.env
+.env.*
+*.log
+
+# Python / editor / OS noise
+__pycache__/
+*.pyc
+.DS_Store
