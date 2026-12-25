@@ -1,5 +1,7 @@
 # NemoChonk Nano 95B A7B on RTX 8000
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 Turnkey Linux launcher for running `NemoChonk-Nano-95B-A7B` with [`chonk.cpp`](https://github.com/V3sr/chonk.cpp) on a single 48 GB NVIDIA Quadro RTX 8000 (Turing, `sm_75`).
 
 `run.sh` checks for the weights in `./models`, downloads them with `uvx`/`hf` when missing, installs the official prebuilt CUDA `chonk.cpp` runtime into `./.chonk` on first run if `chonk` is not already available, and serves an OpenAI-compatible API with `llama-server`. If the prebuilt runtime crashes on startup on this CPU, it automatically falls back to building a portable runtime from the pinned upstream source.
@@ -188,3 +190,7 @@ If the build toolchain (`git`, CMake, C++ compiler, `nvcc`) is unavailable, `run
 - [`chonk.cpp`](https://github.com/V3sr/chonk.cpp) is MIT-licensed.
 - The GGUF weights are a derivative of `mistralai/NemoChonk-Nano-95B-A7B-Preview` and are distributed under the **Mistral 5 Ecosystem Open-Weight License**. Review the model repository's `LICENSE.md` before downloading or using the weights.
 - Model files are served from [`V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF`](https://huggingface.co/V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF).
+
+## License
+
+Released under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of [`LICENSE`](LICENSE).
